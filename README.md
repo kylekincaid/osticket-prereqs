@@ -344,11 +344,11 @@ If the installation completes successfully, validate that both portals load:
 - **End User Portal:**  
   http://localhost/osTicket/
 
-At this point, osTicket is installed and operational.  
-**Stop here for Repo 1.**
-
-➡️ Continue to the next repository for post-installation hardening and configuration:  
-**osTicket: Post-Installation Configuration**
+At this stage, osTicket is fully installed and operational within the Windows 10 Azure virtual machine.
 
 ---
+
+With the application running, required dependencies installed, and core services functioning, this concludes the **Prerequisites and Installation** phase.
+
+➡️ Continue to [osTicket: Post-Installation Configuration](https://github.com/kylekincaid/post-install-config) to secure the deployment and prepare it for real-world use.
 
