@@ -336,41 +336,19 @@ Click:
 
 ## 23) Confirm installation success
 
-If successful, you should see a completion message.
+If the installation completes successfully, validate that both portals load:
 
-Congratulations — osTicket should now be installed.
+- **Admin / Staff Control Panel (SCP) Login:**  
+  http://localhost/osTicket/scp/login.php
 
-Admin login page:
+- **End User Portal:**  
+  http://localhost/osTicket/
 
-- http://localhost/osTicket/scp/login.php
+At this point, osTicket is installed and operational.  
+**Stop here for Repo 1.**
 
-End user portal:
-
-- http://localhost/osTicket/
-
----
-
-## 24) Clean up (Required)
-
-After installation:
-
-1. Delete the setup directory:
-
-    C:\inetpub\wwwroot\osTicket\setup
-
-2. Set permissions to **Read only** on:
-
-    C:\inetpub\wwwroot\osTicket\include\ost-config.php
-
-This reduces risk by preventing the installer directory from being reused and by locking the config file.
+➡️ Continue to the next repository for post-installation hardening and configuration:  
+**osTicket: Post-Installation Configuration**
 
 ---
 
-## Outcome
-
-At this point, osTicket is installed and accessible locally within the VM via:
-
-- Admin (SCP): http://localhost/osTicket/scp/login.php  
-- End Users: http://localhost/osTicket/
-
-Next repository in this series: **osTicket: Post-Installation Configuration**
