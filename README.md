@@ -68,6 +68,11 @@ Create a Windows 10 VM in Microsoft Azure with the following settings:
 - Username: `labuser`
 - Password: `osTicketPassword1!`
 
+<img width="1183" height="811" alt="image" src="https://github.com/user-attachments/assets/b7f6a71d-7fe6-42ae-a64e-5ea455b33808" />
+
+<img width="1177" height="805" alt="image" src="https://github.com/user-attachments/assets/0c757ff6-1368-417e-a814-956587fd3b92" />
+
+
 ---
 
 ## 2) Log into the VM with Remote Desktop
@@ -76,6 +81,21 @@ Connect to the VM using **Remote Desktop (RDP)** and log in with:
 
 - Username: `labuser`
 - Password: `osTicketPassword1!`
+
+After you create the VM, it should start automatically. Navigate to the resource and copy the public IP address as shown in the following screenshots:
+
+<img width="1693" height="821" alt="image" src="https://github.com/user-attachments/assets/f5226400-fa97-445a-90fc-ab52c5fe60c7" />
+
+Next, open Remote Desktop and paste the public IP address to open the login window.
+
+<img width="537" height="306" alt="image" src="https://github.com/user-attachments/assets/1dbce845-6883-4bb1-a417-c72ff82829db" />
+
+Log in with the credentials used when creating the VM:
+
+- Username: `labuser`
+- Password: `osTicketPassword1!`
+
+
 
 ---
 
@@ -103,6 +123,8 @@ Enable IIS and CGI support:
     World Wide Web Services  
     -> Application Development Features  
     -> [X] CGI
+  <img width="773" height="736" alt="image" src="https://github.com/user-attachments/assets/66387067-57c8-4841-b420-d1e21d64c00d" />
+
 
 ---
 
@@ -182,9 +204,13 @@ Open **Internet Information Services (IIS) Manager** with administrative privile
 Inside IIS:
 
 1. Open **PHP Manager**
+  <img width="1416" height="730" alt="image" src="https://github.com/user-attachments/assets/bcfa8b54-49c0-41a9-8264-072bd3c528e6" />
+
 2. Register the PHP executable by pointing it to:
 
     C:\PHP\php-cgi.exe
+<img width="1176" height="653" alt="image" src="https://github.com/user-attachments/assets/bec03a5d-c6cb-41a1-a95a-af8eb88b764b" />
+
 
 ---
 
@@ -211,10 +237,14 @@ From the `osTicket-Installation-Files` folder:
 2. Copy the `upload` folder into:
 
     c:\inetpub\wwwroot
+<img width="1023" height="614" alt="image" src="https://github.com/user-attachments/assets/239a8d79-f6d8-4526-a67a-3926b67707ac" />
+
 
 3. Inside `c:\inetpub\wwwroot`, rename:
 
 - `upload` → `osTicket`
+<img width="1017" height="616" alt="image" src="https://github.com/user-attachments/assets/3661a42d-827d-4a6e-8980-b8f9a4bdf757" />
+
 
 ---
 
@@ -242,6 +272,9 @@ In IIS:
 
 This opens osTicket in your browser.
 
+<img width="748" height="941" alt="image" src="https://github.com/user-attachments/assets/b9a7005b-d1b1-430d-a5b5-bbf9b373a664" />
+
+
 ---
 
 ## 17) Enable required PHP extensions for osTicket
@@ -259,7 +292,12 @@ Go back to IIS:
 - `php_intl.dll`
 - `php_opcache.dll`
 
+<img width="1166" height="730" alt="image" src="https://github.com/user-attachments/assets/040000bb-993f-484f-86e3-87eb77659440" />
+
+
 Now refresh the osTicket page in your browser and observe that the requirement checks change.
+
+<img width="739" height="839" alt="image" src="https://github.com/user-attachments/assets/4b25741a-1c3e-436c-8543-799246fb7943" />
 
 ---
 
@@ -338,11 +376,17 @@ Click:
 
 If the installation completes successfully, validate that both portals load:
 
-- **Admin / Staff Control Panel (SCP) Login:**  
+- **Admin / Staff Control Panel (SCP) Login:**
   http://localhost/osTicket/scp/login.php
+  
+  <img width="1883" height="924" alt="image" src="https://github.com/user-attachments/assets/65424436-17fa-4fb1-a28f-434d170c4f21" />
+
 
 - **End User Portal:**  
   http://localhost/osTicket/
+  
+  <img width="1052" height="683" alt="image" src="https://github.com/user-attachments/assets/25ed4ad7-a1db-480c-bbfc-9d5810509f5e" />
+
 
 At this stage, osTicket is fully installed and operational within the Windows 10 Azure virtual machine.
 
